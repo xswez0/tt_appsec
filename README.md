@@ -1,3 +1,3 @@
-# tt_appsec-
+# tt_appsec
 
 Test project
